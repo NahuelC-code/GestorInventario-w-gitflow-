@@ -1,6 +1,6 @@
 import sqlite3
 import datetime
-from funciones_productos import (
+from functions import (
     registrar_producto,
     mostrar_productos,
     eliminar_productos,
